@@ -2,6 +2,8 @@
   <!-- <img src="./assets/logo.png" alt="Project Logo" width="80" /> -->
   <!-- <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/d778f8f7-dbdf-4647-a5a3-eba0fddb4c8e" /> -->
 
+
+
   <h1>AgentGuard</h1>
   <p><strong>Local replay, cost circuit-breaker, and chaos proxy for AI agents & MCP servers.</strong></p>
 
@@ -28,6 +30,7 @@
 </div>
 
 <br />
+  <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/d54b60d5-228c-4b80-a787-8e440fcb8cd3" />
 
 ## Why AgentGuard?
 
