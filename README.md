@@ -8,10 +8,10 @@
   <p><strong>Local replay, cost circuit-breaker, and chaos proxy for AI agents & MCP servers.</strong></p>
 
   <p>
-    <a href="https://github.com/dhirajkumar/agentguard/stargazers"><img src="https://img.shields.io/github/stars/dhirajkumar/agentguard?style=flat-square" alt="Stars" /></a>
+    <a href="https://github.com/d25-Software/AgentGuard/stargazers"><img src="https://img.shields.io/github/stars/d25-Software/AgentGuard?style=flat-square" alt="Stars" /></a>
     <a href="https://www.npmjs.com/package/agentguard"><img src="https://img.shields.io/npm/v/agentguard?style=flat-square" alt="npm version" /></a>
-    <a href="https://github.com/dhirajkumar/agentguard/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dhirajkumar/agentguard?style=flat-square" alt="License" /></a>
-    <a href="https://github.com/sponsors/dhirajkumar"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square" alt="Sponsor" /></a>
+    <a href="https://github.com/d25-Software/AgentGuard/blob/main/LICENSE"><img src="https://img.shields.io/github/license/d25-Software/AgentGuard?style=flat-square" alt="License" /></a>
+    <a href="https://github.com/sponsors/dhirajkrjp"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square" alt="Sponsor" /></a>
   </p>
 
   <p>
@@ -50,3 +50,4 @@ Start the proxy and local dashboard in one command (no installation required):
 
 ```bash
 npx agentguard --max-cost 1.00
+```
